@@ -324,6 +324,137 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
 .arc-close{margin-top:20px;background:var(--navy);color:#f2f0e8;border:0;border-radius:999px;padding:10px 20px;font-weight:600}
 .arc-none{color:var(--muted);padding:18px 0}
 @media (max-width:820px){.arc-controls{grid-template-columns:1fr 1fr}.arc-controls .arc-search{grid-column:1/-1}}
+
+/* ===== reorganized pages: large readable type, page views, chapters ===== */
+body{font-size:19px;line-height:1.65}
+.page[hidden]{display:none}
+button{min-height:48px}
+.lede{font-size:20px;line-height:1.6}
+.eyebrow{font-size:14px}
+figcaption{font-size:16px;line-height:1.5}
+.topbar-title{color:var(--ink);text-decoration:none}
+.menu-drawer a{font-size:20px;padding:16px 12px;min-height:56px}
+.menu-drawer a[aria-current="page"]{background:var(--surface2);box-shadow:inset 4px 0 0 var(--gold)}
+.btn-primary{display:inline-block;background:var(--gold);color:#16233a;font-weight:700;font-size:20px;
+  text-decoration:none;border-radius:999px;padding:16px 34px;min-height:56px;line-height:1.3}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--gold-soft);outline:3px solid var(--gold);outline-offset:2px}
+.btn-ghost{display:inline-block;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  font-weight:600;font-size:18px;text-decoration:none;border-radius:999px;padding:14px 26px;min-height:56px;line-height:1.3}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--gold);outline:3px solid var(--gold-soft);outline-offset:2px}
+.hero p{font-size:19px;line-height:1.65}
+.hero .grid{align-items:start}
+.hero figure{margin-top:6px}
+.hero blockquote{font-size:26px;line-height:1.45}
+.hero blockquote cite{font-size:17px}
+.hero-cta{margin:26px 0 18px}
+.hero .btn-primary{background:var(--gold);color:#16233a}
+.hero-links{font-size:18px}
+.stat span{font-size:15px}
+.page-head{padding-bottom:0}
+.page-head h1{font-size:clamp(2.2rem,6vw,3.2rem);margin:0 0 10px}
+.cause h1{color:#fff;font-size:clamp(2.2rem,6vw,3.2rem);margin:0 0 10px}
+.about h1{font-size:clamp(2rem,5.5vw,2.9rem);margin:0 0 10px}
+.ack-head{font-size:1.6rem;margin:30px 0 8px}
+.newly-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.newly-list li{display:flex;gap:18px;background:var(--surface);border:1px solid var(--line);
+  border-radius:16px;padding:20px 22px;font-size:18px;line-height:1.6}
+.newly-date{flex:0 0 150px;font-weight:700;color:var(--gold);font-size:16px;padding-top:3px}
+.chapter-index{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 22px}
+.chapter-index a{border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;
+  font-weight:600;font-size:17px;border-radius:999px;padding:12px 20px;min-height:52px;line-height:1.35}
+.chapter-index a:hover,.chapter-index a:focus-visible{border-color:var(--gold)}
+.chapter-index a[aria-current="true"]{background:var(--navy);color:#f2f0e8;border-color:var(--navy)}
+.chapter-progress{font-weight:700;color:var(--muted);margin:0 0 8px;font-size:17px}
+.progress-track{height:8px;border-radius:99px;background:var(--surface2);overflow:hidden;margin-bottom:10px}
+.progress-fill{height:100%;width:0;background:var(--gold);border-radius:99px;transition:width .3s ease}
+.chapter{padding:26px 0 30px;max-width:76ch}
+.chapter[hidden]{display:none}
+.chapter-when{font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-size:15px;margin:0 0 6px}
+.chapter h2{font-size:clamp(2rem,5.5vw,2.8rem)}
+.chapter-body{font-family:"EB Garamond",Georgia,serif;font-size:22px;line-height:1.7}
+.chapter-body p{margin:0 0 18px}
+.chapter-sub{font-size:1.9rem;margin:30px 0 8px}
+.chapter .decisions{margin:18px 0 24px}
+.chapter-quote{margin:24px 0;padding:4px 0 4px 20px;border-left:3px solid var(--gold);
+  font-family:"EB Garamond",serif;font-size:25px;font-style:italic;line-height:1.5}
+.chapter-quote cite{display:block;font-size:17px;font-style:normal;color:var(--muted);margin-top:8px}
+.chapter-sources{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin:28px 0}
+.chapter-sources h3{margin:0 0 10px;font-size:1.5rem}
+.chapter-sources ul{margin:0;padding-left:22px}
+.chapter-sources li{margin:8px 0;font-size:18px;line-height:1.55}
+.chapter-nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:10px}
+.decision p{font-size:18px;line-height:1.6}
+.decision .hint{font-size:17px}
+.letter-btn .t{font-size:17px}
+.letter-btn .d{font-size:1.35rem}
+.paper .meta{font-size:17px}
+.paper .body{font-size:22px;line-height:1.7}
+.paper .note{font-size:18px;line-height:1.6}
+.thumbs span{font-size:14px}
+.pager button{padding:14px 24px;font-size:17px;min-height:54px}
+.early-card p{font-size:18px;line-height:1.6}
+.early-card .meta{font-size:17px}
+details.early-more blockquote{font-size:21px;line-height:1.6}
+details.early-more .note{font-size:17px;line-height:1.6}
+details.early-more summary{min-height:48px;display:flex;align-items:center;font-size:18px}
+details.card summary{min-height:56px;font-size:19px}
+details.card .inner{font-size:18px;line-height:1.65}
+.filters button{padding:13px 22px;font-size:17px;min-height:52px}
+.obj p{font-size:18px;line-height:1.6}
+.tag{font-size:13.5px}
+.sib p{font-size:18px;line-height:1.6}
+.sib .role{font-size:15px}
+.lineage .person{font-size:17px;padding:11px 18px}
+.doc p{font-size:18px;line-height:1.6}
+.doc blockquote{font-size:20px;line-height:1.55}
+.cause p{font-size:19px;line-height:1.65}
+.about .joan{font-size:24px;line-height:1.6}
+.about p{font-size:19px;line-height:1.65}
+.credits{font-size:16.5px;line-height:1.6}
+.contact p{font-size:19px;line-height:1.65}
+.contact .contact-note{font-size:17px}
+.resources p{font-size:18px;line-height:1.6}
+.resources .domain{font-size:15px}
+footer{font-size:17px;line-height:1.6}
+.arc-controls label{font-size:15px}
+.arc-controls input,.arc-controls select{min-height:54px;font-size:18px;padding:12px 14px}
+.arc-controls .arc-clear{min-height:54px;font-size:17px;padding:12px 20px}
+.arc-count{font-size:17px}
+.arc-head{padding:18px 20px;min-height:56px}
+.arc-head .arc-date{font-size:1.3rem}
+.arc-head .arc-who{font-size:19px}
+.arc-head .arc-sum{font-size:18px;line-height:1.55}
+.arc-head .arc-meta{font-size:16px}
+.arc-detail .arc-sub{font-size:17px}
+.arc-photos span{font-size:14.5px}
+.arc-text{font-size:21px;line-height:1.7}
+.arc-source{font-size:17px;line-height:1.6}
+.arc-close{padding:14px 26px;font-size:17px;min-height:54px}
+.archive-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.archive-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:16px;
+  padding:22px;text-decoration:none;color:var(--ink);min-height:56px}
+.archive-card strong{font-family:"EB Garamond",Georgia,serif;font-size:1.55rem;display:block;margin-bottom:6px}
+.archive-card span{color:var(--muted);font-size:18px;line-height:1.6;display:block}
+.archive-card:hover,.archive-card:focus-visible{border-color:var(--gold);outline:3px solid var(--gold-soft);outline-offset:2px}
+.page-back{font-size:18px;margin:34px 0 10px}
+.arc-item{scroll-margin-top:68px}
+section[id]{scroll-margin-top:68px}
+.page-back a{display:inline-block;padding:10px 2px}
+@media (max-width:820px){
+  .hero .grid{display:flex;flex-direction:column;gap:8px;align-items:stretch;text-align:left}
+  .hero-copy{display:contents}
+  .hero-eyebrow{order:1}.hero h1{order:2}.hero .dates{order:3}
+  .hero figure{order:4;max-width:340px;width:100%;margin:10px auto 6px}
+  .hero-quote{order:5}.hero-cta{order:6}.hero-intro{order:7}
+  .hero-links{order:8}.hero .stats{order:9}
+  .hero-cta .btn-primary{display:block;text-align:center;font-size:21px;padding:18px 24px}
+  .newly-list li{flex-direction:column;gap:4px}
+  .newly-date{flex:none}
+  .archive-cards{grid-template-columns:1fr}
+  .chapter-nav .btn-primary,.chapter-nav .btn-ghost{flex:1 1 auto;text-align:center}
+  .letter-list{grid-template-columns:1fr}
+  body{font-size:19px}
+}
 </style>
 </head>
 <body>
@@ -331,81 +462,256 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
 <div class="topbar">
   <div class="wrap topbar-inner">
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sectionMenu"><span></span><span></span><span></span></button>
-    <span class="topbar-title">Father Byles</span>
+    <a class="topbar-title" href="#home">Father Byles</a>
   </div>
-  <nav class="menu-drawer" id="sectionMenu" aria-label="Sections" hidden><div class="wrap">
-    <a href="#story">The story</a>
-    <a href="#early">The early letters</a>
-    <a href="#letters">The letters, 1912</a>
-    <a href="#archive">Letters archive · 59 documents</a>
-    <a href="#timeline">Timeline</a>
-    <a href="#objects">Objects &amp; photographs</a>
-    <a href="#family">The family</a>
-    <a href="#aftermath">Aftermath</a>
-    <a href="#cause">The cause</a>
-    <a href="#further-reading">Further reading &amp; friends</a>
-    <a href="#about">About this archive</a>
-    <a href="#contact">Contact</a>
+  <nav class="menu-drawer" id="sectionMenu" aria-label="Menu" hidden><div class="wrap">
+    <a href="#story" data-nav="story">Story</a>
+    <a href="#letters" data-nav="letters">Letters</a>
+    <a href="#archive" data-nav="archive">Archive</a>
+    <a href="#family" data-nav="family">Family</a>
+    <a href="#cause" data-nav="cause">The Cause</a>
+    <a href="#about" data-nav="about">About</a>
   </div></nav>
 </div>
 <div class="menu-backdrop" id="menuBackdrop" hidden></div>
 
+<div class="page" data-page="home">
 <header class="hero"><div class="wrap"><div class="grid">
-  <div>
-    <p class="eyebrow" style="color:var(--gold-soft)">A family archive</p>
+  <div class="hero-copy">
+    <p class="eyebrow hero-eyebrow" style="color:var(--gold-soft)">A family archive</p>
     <h1>Father Thomas<br>Roussel Davids Byles</h1>
     <p class="dates">26 February 1870 — 15 April 1912</p>
-    <p>Born Roussel Davids Byles — the family called him Roussel; he took the name Thomas when he became
+    <blockquote class="hero-quote">“I have booked by Titanic due on 17th. Hilda says there is no frock coat.”
+      <cite>— Father Thomas Byles to his brother William, <a href="#letters/1912-04-03">3 April 1912</a>, seven days before he sailed</cite></blockquote>
+    <p class="hero-cta"><a class="btn-primary" href="#story/1">Read his story</a></p>
+    <p class="hero-intro">Born Roussel Davids Byles — the family called him Roussel; he took the name Thomas when he became
     a Catholic in 1894. Priest of Ongar in Essex, scholar of Rossall and Balliol, and a second-class passenger on the
     <em>Titanic</em> — crossing the Atlantic to officiate at his younger brother William's wedding in Brooklyn.
     He never arrived. What he left behind has been kept in his family's hands ever since: the early letters in which the brothers argued their way
     toward Rome, five letters written in the last four months of his life, the marriage booklet he sent
-    ahead, his school prize books, and the papers of the brother who waited for him. Many hands have kept
-    his story alive since — his parish at Ongar, researchers and writers, and those who pray for his cause —
-    while the family preserved these papers, generation to generation. Joan Barry, William's granddaughter,
-    is one of those who shared family material online over the years; this archive gathers the family's own
+    ahead, his school prize books, and the papers of the brother who waited for him. This archive gathers the family's own
     letters and books, now photographed and transcribed so they can be read whole.</p>
-    <p>Start with <a href="#letters">his five letters to William from January to April 1912</a>,
+    <p class="hero-links">Or start with <a href="#letters">his five letters to William from January to April 1912</a>,
     search <a href="#archive">the complete archive of 59 transcribed letters and documents</a>, or read about
     <a href="#cause">the cause for his canonization as the “Saint of the <em>Titanic</em>”</a>.</p>
-    <blockquote>“Perished in ‘Titanic’ disaster, giving comfort and courage to others.”
-      <cite>— the Byles family pedigree chart, beside his name</cite></blockquote>
     <div class="stats">
       <div class="stat"><b>5</b><span>letters, Jan–Apr 1912</span></div>
       <div class="stat"><b>144</b><span>marriage booklets ordered</span></div>
       <div class="stat"><b>35s</b><span>saved by booking the <em>Celtic</em></span></div>
-      <div class="stat"><b>5 days</b><span>from sailing to the wedding</span></div>
+      <div class="stat"><b>10 days</b><span>from sailing to the wedding</span></div>
     </div>
   </div>
   <figure>
     <img data-src-key="web-byles-portrait" alt="Black-and-white studio portrait of Father Thomas Byles in clerical dress, wearing round spectacles">
-    <figcaption>Father Thomas Byles. Portrait reproduced from the public historical record — see credits below.</figcaption>
+    <figcaption>Father Thomas Byles. Portrait reproduced from the public historical record — see <a href="#about">credits</a> below.</figcaption>
   </figure>
 </div></div></header>
-
 <main class="wrap">
+<section class="newly" aria-labelledby="newlyHead">
+  <p class="eyebrow">The archive grows</p>
+  <h2 id="newlyHead">Newly added</h2>
+  <ul class="newly-list">
+    <li><span class="newly-date">1 January 2027</span>
+      <div><strong><a href="#about/contact">Contact the family</a></strong> — a way to write to the family
+      about corrections, documents, photographs, or family connections: archive@fatherbyles.org.</div></li>
+    <li><span class="newly-date">1 January 2027</span>
+      <div><strong><a href="#about">Acknowledgments, gathered on About</a></strong> — the credit for keeping
+      Father Thomas's story alive is shared, as it should be, among the many people who have carried it.</div></li>
+    <li><span class="newly-date">31 December 2026</span>
+      <div><strong><a href="#archive">The Letters Archive — 59 documents</a></strong>, 1886–1915, each with its
+      full transcription and, where the family holds them, its photographs. Searchable by word, writer, and recipient.</div></li>
+    <li><span class="newly-date">December 2026</span>
+      <div><strong><a href="#letters/early">The early letters, 1892–1907</a></strong> — the brothers arguing their
+      way toward Rome, photographed and transcribed from the family papers.</div></li>
+  </ul>
+</section>
+</main>
+</div>
 
-<section id="story">
-  <p class="eyebrow">The story in brief</p>
-  <h2>Three decisions put him on that ship</h2>
+<div class="page" data-page="story" hidden>
+<main class="wrap">
+<section class="page-head">
+  <p class="eyebrow">His life, in short chapters</p>
+  <h1>The story of Father Thomas</h1>
+  <p class="lede">Seven short chapters, from a minister's son at Rossall to the cause for his canonization
+  today. Each chapter links to the letters and documents it rests on, so you can read the sources
+  themselves.</p>
+  <nav class="chapter-index" aria-label="Chapters">
+    <a href="#story/1">1 · A minister’s son</a>
+    <a href="#story/2">2 · Oxford, and the road to Rome</a>
+    <a href="#story/3">3 · Priest at Ongar</a>
+    <a href="#story/4">4 · The wedding decisions</a>
+    <a href="#story/5">5 · Titanic</a>
+    <a href="#story/6">6 · The aftermath</a>
+    <a href="#story/7">7 · The cause today</a>
+  </nav>
+  <p class="chapter-progress" id="chapterProgress" aria-live="polite"></p>
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+</section>
+<article class="chapter" data-chapter="1" hidden>
+  <p class="chapter-when">1870–1889</p>
+  <h2>A minister’s son, a Rossall schoolboy</h2>
+  <div class="chapter-body">
+    <p>Roussel Davids Byles was born on 26 February 1870, the eldest of seven children of the Rev. Alfred
+    Holden Byles, a Congregational minister, and Louisa Bridget Davids. The family called him Roussel;
+    the name Thomas came much later.</p>
+    <p>At Rossall School in Lancashire he won a Foundation Scholarship, the Ainslie Gold Medal for
+    mathematics in both 1888 and 1889, and a scholarship to Balliol College, Oxford. The gilt Browning
+    and Milton sets the family preserved sit squarely in these years, and the Rossall Register lists
+    exactly one Byles: him. His parents' letters to the teenage Roussel — his mother urging him to decide
+    which section of Christ's Church to join — are the first documents in the archive.</p>
+  </div>
+  <div class="chapter-sources">
+    <h3>Read the sources</h3>
+    <ul><li><a href="#archive/1886-11-27-mother-to-roussel-byles">His mother to Roussel, 27 November [1886]</a></li><li><a href="#archive/1886-12-04-alfred-holden-byles-to-roussel-byles">His father to Roussel, 4 December 1886</a></li><li><a href="#archive/c1880s-rossall-schools-fleetwood-photograph">Rossall Schools, Fleetwood — photograph</a></li><li><a href="#objects">His Rossall prize books, in Objects &amp; photographs</a></li></ul>
+  </div>
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <span></span>
+    <a class="btn-primary" href="#story/2">Next: Oxford, and the road to Rome →</a>
+  </nav>
+</article>
+<article class="chapter" data-chapter="2" hidden>
+  <p class="chapter-when">1889–1902</p>
+  <h2>Oxford, and the road to Rome</h2>
+  <div class="chapter-body">
+    <p>At Balliol, Roussel's younger brother William was drawn toward Rome first — and Roussel argued the
+    Anglican case with him, honestly and at length. In November 1892 he took Willie's letters straight to
+    Charles Gore, the leading Anglican theologian; the following January he closed a long theological
+    letter with the words: “Buy the Truth, and sell it not.”</p>
+    <p>Within about a year William had converted. In 1894 Roussel followed him into the Catholic Church,
+    taking the name Thomas. By 1897 he was a seminarian at St Edmund's College, Ware, receiving a postcard
+    in Latin from “Gulielmus” — William — and he was ordained in 1902.</p>
+  </div>
+  <div class="chapter-sources">
+    <h3>Read the sources</h3>
+    <ul><li><a href="#letters/early">The early letters, 1892–1907</a></li><li><a href="#archive/1892-11-24-roussel-byles-to-william-byles-postcard">Postcard to William, Oxford, 24 November 1892</a></li><li><a href="#archive/1893-01-30-roussel-byles-to-william-byles">“Buy the Truth, and sell it not”, 30 January 1893</a></li><li><a href="#archive/1902-05-07-william-byles-to-thomas-byles">William to Thomas on the eve of his ordination, 7 May 1902</a></li></ul>
+  </div>
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <a class="btn-ghost" href="#story/1">← Previous chapter</a>
+    <a class="btn-primary" href="#story/3">Next: Priest at Ongar →</a>
+  </nav>
+</article>
+<article class="chapter" data-chapter="3" hidden>
+  <p class="chapter-when">1902–1911</p>
+  <h2>Priest at Ongar</h2>
+  <div class="chapter-body">
+    <p>Ordained, Father Thomas served the small Essex parish of St Helen's, Ongar, writing home from
+    “Catholic Presbytery, Ongar, Essex.” His library and belongings remained there in 1912.</p>
+    <p>The letters of these years are quieter: a Christmas greeting to William in 1903, full of London
+    church news and diocesan gossip, signed simply “R.” And in 1907 the direction of travel reversed —
+    William, settled in America, sent a picture postcard of the liner <em>La Gascogne</em> as he sailed
+    back to the USA: “Goodbye — au revoir.” A later pencil note in a family hand adds: “probably last
+    time father saw TRB.”</p>
+  </div>
+  <div class="chapter-sources">
+    <h3>Read the sources</h3>
+    <ul><li><a href="#archive/1903-11-29-thomas-byles-to-william-byles">Christmas greeting to William, 29 November [1903]</a></li><li><a href="#archive/1907-08-31-william-byles-to-thomas-byles-postcard">“Goodbye — au revoir”, 31 August 1907</a></li><li><a href="#letters/early">The early letters, 1892–1907</a></li></ul>
+  </div>
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <a class="btn-ghost" href="#story/2">← Previous chapter</a>
+    <a class="btn-primary" href="#story/4">Next: The wedding decisions →</a>
+  </nav>
+</article>
+<article class="chapter" data-chapter="4" hidden>
+  <p class="chapter-when">January–April 1912</p>
+  <h2>The wedding decisions</h2>
+  <div class="chapter-body">
+    <p>William and Katherine Russell were betrothed on 27 December 1911, and the wedding was set for the
+    spring, in Brooklyn. Father Thomas was to officiate. Between January and April 1912 he wrote William
+    five letters from Ongar — and in them you can watch the booking change, decision by decision.</p>
+<h3 class="serif chapter-sub">Three decisions put him on that ship</h3>
   <p class="lede">The published version is simple: a priest sailed on the <em>Titanic</em> for his brother's wedding.
   His own letters tell a slower, more human story — a chain of small family decisions, any one of which
   could have kept him off the ship. Tap each one.</p>
   <div class="decisions" id="decisions"></div>
+    <p>On 3 April, William's telegram fixed the wedding for the 20th. That morning Father Thomas changed
+    his booking to <em>Titanic</em>, ordered a gross of marriage booklets, and added, almost as an
+    afterthought: “Hilda says there is no frock coat.”</p>
+  </div>
+  <div class="chapter-sources">
+    <h3>Read the sources</h3>
+    <ul><li><a href="#letters/1912-01-16">Letter to William, 16 January 1912</a></li><li><a href="#letters/1912-03-08">Letter to William, 8 March 1912</a></li><li><a href="#letters/1912-03-12">Letter to William, 12 March 1912</a></li><li><a href="#letters/1912-04-03">Letter to William, 3 April 1912 — “Hilda says there is no frock coat”</a></li><li><a href="#archive/1912-04-03-ej-purbrick-to-william-byles">Fr. Purbrick to William, 3 April 1912</a></li></ul>
+  </div>
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <a class="btn-ghost" href="#story/3">← Previous chapter</a>
+    <a class="btn-primary" href="#story/5">Next: Titanic →</a>
+  </nav>
+</article>
+<article class="chapter" data-chapter="5" hidden>
+  <p class="chapter-when">10–15 April 1912</p>
+  <h2>Titanic</h2>
+  <div class="chapter-body">
+    <p>He boarded at Southampton on 10 April 1912, a second-class passenger due in New York on the 17th,
+    travelling to officiate at William's wedding on the 20th. Aboard ship he wrote to Miss Field — the
+    one letter in this archive that comes from outside the family papers.</p>
+    <p>Survivors recalled him helping women and children into the boats, hearing confessions, and leading
+    prayers on deck for those who remained. Lawrence's letter home, a week after the sinking, already
+    carried that account: “his last hours were spent in helping women into the boats and subsequently
+    doing what he could … in comforting those who remained.” His body was never recovered.</p>
+    <blockquote class="chapter-quote">“Perished in ‘Titanic’ disaster, giving comfort and courage to others.”
+      <cite>— the Byles family pedigree chart, beside his name</cite></blockquote>
+  </div>
+  <div class="chapter-sources">
+    <h3>Read the sources</h3>
+    <ul><li><a href="#archive/1912-04-10-thomas-byles-to-miss-field">Letter written on board RMS Titanic, 10 April 1912</a></li><li><a href="#archive/1912-04-21-william-byles-to-mrs-russell">William to Mrs Russell, 21 April 1912 — survivor accounts</a></li><li><a href="#archive/1912-04-22-lawrence-byles-to-uncle-fred">Lawrence to Uncle Fred, 22 April 1912</a></li></ul>
+  </div>
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <a class="btn-ghost" href="#story/4">← Previous chapter</a>
+    <a class="btn-primary" href="#story/6">Next: The aftermath →</a>
+  </nav>
+</article>
+<article class="chapter" data-chapter="6" hidden>
+  <p class="chapter-when">April 1912 and after</p>
+  <h2>The aftermath</h2>
+  <div class="chapter-body">
+    <p>Hope, a quiet wedding, a claim, and a refusal — documented within eight days of the sinking and in
+    the months that followed. William found it impossible to postpone his wedding and was married
+    privately on Saturday 20 April; Katherine kept the marriage booklet Roussel had sent ahead.</p>
+    <p>The six surviving brothers and sisters claimed against White Star; the company's counsel declined
+    responsibility, politely and completely. Condolence letters arrived through the spring and summer —
+    by August 1912, one priest was already asking Father Thomas's intercession.</p>
+  </div>
+  <div class="chapter-sources">
+    <h3>Read the sources</h3>
+    <ul><li><a href="#family/aftermath">The aftermath, in the family’s papers</a></li><li><a href="#archive/1912-04-22-byles-siblings-notice-of-claim-titanic">Notice of claim, 22 April 1912</a></li><li><a href="#archive/1912-07-19-burlingham-montgomery-beecher-to-lawrence-byles">White Star’s answer, 19 July 1912</a></li><li><a href="#archive/1912-08-20-j-cooreman-to-mr-byles">Fr. Cooreman to William, 20 August 1912</a></li></ul>
+  </div>
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <a class="btn-ghost" href="#story/5">← Previous chapter</a>
+    <a class="btn-primary" href="#story/7">Next: The cause today →</a>
+  </nav>
+</article>
+<article class="chapter" data-chapter="7" hidden>
+  <p class="chapter-when">1912–today</p>
+  <h2>The cause today</h2>
+  <div class="chapter-body">
+    <p>Father Byles is remembered as the “Saint of the <em>Titanic</em>,” and there is an active cause for
+    his canonization, promoted by Fr. Graham Smith and the parish of St Helen's, Ongar — the parish where
+    he served and from which he wrote these letters.</p>
+    <p>Because his body was never recovered and he travelled light, very few of his personal effects
+    survive anywhere. The letters and books his family kept and preserved, generation to generation, are
+    among the closest things to him that remain — and they can now be read whole.</p>
+  </div>
+  <div class="chapter-sources">
+    <h3>Read the sources</h3>
+    <ul><li><a href="#cause">The cause for canonization</a></li><li><a href="#archive">The Letters Archive — 59 documents</a></li><li><a href="#about">About this archive, and who has carried his story</a></li></ul>
+  </div>
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <a class="btn-ghost" href="#story/6">← Previous chapter</a>
+    <a class="btn-primary" href="#letters">Read the letters →</a>
+  </nav>
+</article>
+</main>
+</div>
+
+<div class="page" data-page="letters" hidden>
+<main class="wrap">
+<section class="page-head">
+  <p class="eyebrow">In his own hand</p>
+  <h1>Letters</h1>
+  <p class="lede">The five letters Father Thomas wrote to his brother William in the last four months of
+  his life, and the early letters from the brothers' conversion years. For every document the family
+  holds, see the <a href="#archive">Letters Archive</a>.</p>
 </section>
-
-
-<section id="early">
-  <p class="eyebrow">The conversion years — and after</p>
-  <h2>The early letters, 1892–1907</h2>
-  <p class="lede">Long before the wedding, the brothers were writing about a different crossing. William was
-  drawn toward Rome first, and Roussel — still at Balliol — argued the Anglican case with him, honestly and
-  at length. Within about a year William had converted; Roussel followed in 1894. These pieces, preserved in the family papers and now
-  photographed and transcribed, catch that argument as it happened — and end, in 1907, with a goodbye sent from a departing liner. Tap a photograph to enlarge it,
-  and open each card for excerpts and every page.</p>
-  <div class="early-grid" id="earlyGrid"></div>
-</section>
-
 <section id="letters">
   <p class="eyebrow">In his own hand</p>
   <h2>The letters to William, 1912</h2>
@@ -417,11 +723,24 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
     <article class="paper" id="letterPaper" aria-live="polite"></article>
   </div>
 </section>
+<section id="early">
+  <p class="eyebrow">The conversion years — and after</p>
+  <h2>The early letters, 1892–1907</h2>
+  <p class="lede">Long before the wedding, the brothers were writing about a different crossing. William was
+  drawn toward Rome first, and Roussel — still at Balliol — argued the Anglican case with him, honestly and
+  at length. Within about a year William had converted; Roussel followed in 1894. These pieces, preserved in the family papers and now
+  photographed and transcribed, catch that argument as it happened — and end, in 1907, with a goodbye sent from a departing liner. Tap a photograph to enlarge it,
+  and open each card for excerpts and every page.</p>
+  <div class="early-grid" id="earlyGrid"></div>
+</section>
+</main>
+</div>
 
-
+<div class="page" data-page="archive" hidden>
+<main class="wrap">
 <section id="archive">
   <p class="eyebrow">The complete papers, 1886–1915</p>
-  <h2>The letters archive</h2>
+  <h1>The letters archive</h1>
   <p class="lede">Every letter, postcard, card, certificate and photograph transcribed so far — 59 documents
   in chronological order: 58 from the family papers, plus Father Thomas's letter written aboard
   the <em>Titanic</em>, via Encyclopedia Titanica. Each opens to its full transcription and,
@@ -439,28 +758,53 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
   <p class="arc-count" id="arcCount" aria-live="polite"></p>
   <div id="arcList"></div>
 </section>
-
-<section id="timeline">
-  <p class="eyebrow">1870 — today</p>
-  <h2>A life, and what came after</h2>
-  <p class="lede">Open each entry for the detail behind the date.</p>
-  <div class="timeline" id="timelineList"></div>
+<section class="archive-more" aria-label="More of the archive">
+  <h2>More of the archive</h2>
+  <div class="archive-cards">
+    <a class="archive-card" href="#objects"><strong>Objects &amp; photographs</strong>
+      <span>His Rossall prize books, the Byron with his Balliol card, Katherine's marriage booklet, and the household library.</span></a>
+    <a class="archive-card" href="#timeline"><strong>Timeline</strong>
+      <span>A life, and what came after — 1870 to today, entry by entry.</span></a>
+  </div>
 </section>
+</main>
+</div>
 
+<div class="page" data-page="objects" hidden>
+<main class="wrap">
 <section id="objects">
   <p class="eyebrow">Kept by the family</p>
-  <h2>Objects &amp; photographs</h2>
+  <h1>Objects &amp; photographs</h1>
   <p class="lede">William and Katherine Byles’s household library, with Father Thomas’s own books among them,
   kept by the family ever since. The family always knew it was there; in December 2026 they began
   photographing and transcribing the collection so it can be read and shared whole.
   Items marked “believed to be” are honest best identifications, not certainties.</p>
   <div class="filters" id="filters" role="group" aria-label="Filter objects"></div>
   <div class="gallery" id="gallery"></div>
-</section>
 
+<p class="page-back"><a href="#archive">← Back to the Archive</a> · <a href="#objects">Objects &amp; photographs</a> · <a href="#timeline">Timeline</a></p>
+</section>
+</main>
+</div>
+
+<div class="page" data-page="timeline" hidden>
+<main class="wrap">
+<section id="timeline">
+  <p class="eyebrow">1870 — today</p>
+  <h1>A life, and what came after</h1>
+  <p class="lede">Open each entry for the detail behind the date.</p>
+  <div class="timeline" id="timelineList"></div>
+
+<p class="page-back"><a href="#archive">← Back to the Archive</a> · <a href="#objects">Objects &amp; photographs</a> · <a href="#timeline">Timeline</a></p>
+</section>
+</main>
+</div>
+
+<div class="page" data-page="family" hidden>
+<main class="wrap">
 <section id="family">
   <p class="eyebrow">The seven children</p>
-  <h2>The brothers and sisters</h2>
+  <h1>The brothers and sisters</h1>
   <p class="lede">Children of the Rev. Alfred Holden Byles, a Congregational minister, and Louisa Bridget Davids.
   Thomas, the eldest, became a Catholic priest; his siblings scattered between England and America.
   In April 1912 the six survivors were named together on one legal document.</p>
@@ -490,7 +834,6 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
     </figure>
   </div>
 </section>
-
 <section id="aftermath">
   <p class="eyebrow">April — July 1912</p>
   <h2>The aftermath, in the family's papers</h2>
@@ -498,34 +841,32 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
   and in the months that followed. Tap a document to enlarge it.</p>
   <div class="docs" id="docs"></div>
 </section>
+</main>
+</div>
 
+<div class="page" data-page="cause" hidden>
+<main class="wrap">
 <section id="cause">
   <div class="cause">
     <p class="eyebrow">Ongar, Essex</p>
-    <h2>The cause for canonization</h2>
+    <h1>The cause for canonization</h1>
     <p>Father Byles is remembered as the “Saint of the <em>Titanic</em>”: survivors recalled him helping women and
     children into the boats, hearing confessions, and leading prayers on deck for those who remained.
     Lawrence's letter home, a week after the sinking, already carried that account.</p>
     <p>There is an active cause for his canonization, promoted by Fr. Graham Smith and the parish of
-    St Helen's, Ongar — the Essex parish where he served and from which he wrote these letters. It is
-    carried by many people, not by any one person: those behind the Saint of the <em>Titanic</em> petition,
-    Titanic New York among them, and everyone who has signed and shared it; researchers and writers —
-    Encyclopedia Titanica's contributors among them — who have kept his record accurate and in view; and
-    devotees in many places who pray for his intercession and spread word of him. Because his body was never recovered
+    St Helen's, Ongar — the Essex parish where he served and from which he wrote these letters.
+    Because his body was never recovered
     and he travelled light, very few of his personal effects survive anywhere. That is what makes the letters and books his family kept and preserved
     matter beyond the family: they are among the closest things to him that remain.</p>
     <p style="margin-bottom:0"><em>“He was full dressed and apparently quite well.”</em> — Lawrence Byles, 22 April 1912,
     passing on the last account of his brother.</p>
   </div>
 </section>
-
 <section id="further-reading">
   <p class="eyebrow">Beyond this archive</p>
   <h2>Further reading &amp; friends of the archive</h2>
-  <p class="lede">This family archive is one part of a wider remembrance, and it stands alongside work
-  done by many others. These are the parish he served, the cause that carries his name forward, the
-  petition its supporters have signed and shared, and the researchers and writers who have kept Father
-  Thomas's story in view. Each link opens in a new tab.</p>
+  <p class="lede">The parish he served, the cause that carries his name forward, its petition,
+  and the records kept by researchers and writers. Each link opens in a new tab.</p>
   <ul class="resources">
     <li>
       <a href="https://catholicparishongar.org/father-byles-st-helens-church-chipping-ongar/" target="_blank" rel="noopener">St Helen's, Chipping Ongar — Father Byles <span aria-hidden="true">↗</span></a>
@@ -559,11 +900,15 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
     </li>
   </ul>
 </section>
+</main>
+</div>
 
+<div class="page" data-page="about" hidden>
+<main class="wrap">
 <section id="about">
   <div class="about">
     <p class="eyebrow">About this archive</p>
-    <h2>Kept by the family, carried by many</h2>
+    <h1>Kept by the family, carried by many</h1>
     <p class="joan">No one person kept Father Thomas's story alive, and this archive does not pretend
     otherwise. It has survived because many people, in many places, cared for a piece of it: generations
     of his family who preserved his letters and books and handed them down; Fr. Graham Smith and the
@@ -581,6 +926,7 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
     correspondence between Father Thomas and William is still to be photographed and transcribed, and new
     pieces will be added here as that work goes on. With gratitude to everyone who has helped carry his
     story this far — and a warm welcome to anyone who would like to help carry it further.</p>
+    <h2 class="ack-head">Acknowledgments &amp; photograph credits</h2>
     <p class="credits"><strong>Photographs.</strong> Family archive photographs are the family's own. Public historical
     images: portrait of Father Byles via
     <a href="https://www.titanicdiclaudiobossi.com/Html/Santo%20Byles_332.htm">titanicdiclaudiobossi.com</a>;
@@ -591,7 +937,6 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
     identifications are labelled as such.</p>
   </div>
 </section>
-
 <section id="contact">
   <div class="contact">
     <p class="eyebrow">Write to us</p>
@@ -601,11 +946,11 @@ dialog .close{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
     about what you have read here, please write — every message is read by the family.</p>
     <a class="contact-btn" href="mailto:archive@fatherbyles.org?subject=Father%20Byles%20archive">Email archive@fatherbyles.org</a>
     <p class="contact-note">For matters concerning the cause for canonization, the parish at Ongar
-    and the cause's own site are linked under <a href="#further-reading">Further reading &amp; friends</a> above.</p>
+    and the cause's own site are linked on <a href="#cause">The Cause</a> page.</p>
   </div>
 </section>
-
 </main>
+</div>
 
 <footer><div class="wrap">
   <p class="serif">“I have booked by Titanic due on 17th. Hilda says there is no frock coat.”</p>
@@ -880,7 +1225,7 @@ var EARLY=[
 
 var DECISIONS=[
 {when:"January 1912",title:"June, or April?",text:"A wedding in England on 23 June would satisfy the mourning period — and mean no April crossing.",
- more:"Father Thomas raised it only in case William hesitated, and said plainly he was “quite content with the wedding in April.” William kept April. Read the 16 January letter below."},
+ more:"Father Thomas raised it only in case William hesitated, and said plainly he was “quite content with the wedding in April.” William kept April. Read the 16 January letter in Letters."},
 {when:"8–12 March 1912",title:"Titanic, or the cheaper boat?",text:"If the wedding was the 20th, Titanic; if later, “a slower and cheaper boat.” He booked the Celtic and saved 35 shillings.",
  more:"The Celtic would have reached New York on 19 April. His postscript left the door open: “If you should send word for wedding on 20th after all, I may change to the Titanic in spite of all assurance.”"},
 {when:"3 April 1912",title:"The telegram",text:"William's telegram fixed the wedding for the 20th. That morning, Father Thomas changed his booking to Titanic.",
@@ -891,15 +1236,15 @@ var TIMELINE=[
 {yr:"1870",title:"Born Roussel Davids Byles",text:"26 February 1870, son of the Rev. Alfred Holden Byles, a Congregational minister, and Louisa Bridget Davids. The family called him Roussel; Thomas came later, taken on his conversion to Catholicism in 1894."},
 {yr:"1885–89",title:"Rossall School — and the prize books",text:"At Rossall in Lancashire he won a Foundation Scholarship, the Ainslie Gold Medal for mathematics in both 1888 and 1889, and a scholarship to Balliol College, Oxford. The gilt Browning (1888–89) and Milton (1887) sets the family preserved sit squarely in these years — and the Rossall Register lists exactly one Byles: him.",img:"web-rossall",cap:"Rossall School, Fleetwood — public historical image."},
 {yr:"1889–93",title:"Balliol College, Oxford",text:"His calling card, pasted as a bookplate inside his Byron — “R. D. Byles. Ball. Coll: Oxford.” — was kept with his books in the family library, preserved alongside William and Katherine's and photographed for this archive in December 2026.",img:"byron-card",cap:"His Balliol card, pasted inside the Byron."},
-{yr:"1892–94",title:"The conversion years",text:"William was drawn toward Rome first. From Balliol, Roussel showed Willie's letters to Charles Gore (November 1892) and argued the Anglican case at length (January 1893), closing: “Buy the Truth, and sell it not.” Within about a year William had converted — and in 1894 Roussel followed him, taking the name Thomas. Read the early letters above.",img:"early-1892-front",cap:"The 1892 postcard to Willie, Eve of St Catherine."},
+{yr:"1892–94",title:"The conversion years",text:"William was drawn toward Rome first. From Balliol, Roussel showed Willie's letters to Charles Gore (November 1892) and argued the Anglican case at length (January 1893), closing: “Buy the Truth, and sell it not.” Within about a year William had converted — and in 1894 Roussel followed him, taking the name Thomas. Read the early letters in Letters.",img:"early-1892-front",cap:"The 1892 postcard to Willie, Eve of St Catherine."},
 {yr:"1897",title:"At St Edmund's College, Ware",text:"Now a seminarian, he receives a postcard in Latin from “Gulielmus” at the Jesuit college at Mold — square-root doodle and all: “Oremus pro invicem,” let us pray for one another."},
 {yr:"Ongar",title:"Priest of St Helen's, Ongar",text:"Converted to Catholicism and ordained, he served the small Essex parish of Ongar, writing home from “Catholic Presbytery, Ongar, Essex.” His library and belongings remained there in 1912.",img:"web-ongar",cap:"St Helen's Catholic Church, Ongar — public historical image."},
 {yr:"27 Dec 1911",title:"William and Katherine are betrothed",text:"A solemn betrothal under the Ne Temere decree, recorded in Fr. E. J. Purbrick's letter to William the following April. The wedding was set for the spring."},
-{yr:"Jan–Apr 1912",title:"The five letters",text:"From the mourning-period debate, through the booklet orders and the Celtic booking, to the telegram that changed everything. Read them above, in his own words."},
+{yr:"Jan–Apr 1912",title:"The five letters",text:"From the mourning-period debate, through the booklet orders and the Celtic booking, to the telegram that changed everything. Read them in Letters, in his own words."},
 {yr:"10 Apr 1912",title:"He boards Titanic at Southampton",text:"A second-class passenger, due in New York on the 17th, travelling to officiate at William's wedding on the 20th.",img:"web-titanic",cap:"Titanic leaving Southampton, April 1912 — public historical image."},
 {yr:"15 Apr 1912",title:"The sinking",text:"Survivors recalled him helping women into the boats and comforting those who remained — the account Lawrence passed to the family within the week. His body was never recovered.",major:true},
 {yr:"20 Apr 1912",title:"William's wedding, quietly",text:"“William found it impossible to postpone his wedding and consequently was married privately on Saturday.” Winter, Jennie, and Lawrence were present, with the bride's near relatives. Katherine kept the booklet Roussel had sent.",img:"booklet",cap:"“Sent by Roussel in spring of 1912” — Katherine's marriage booklet."},
-{yr:"1912–today",title:"The cause, and the archive",text:"An active cause for his canonization is promoted by Fr. Graham Smith and St Helen's parish, Ongar, and carried by many others — those behind the Saint of the Titanic petition, Titanic New York among them, researchers and writers such as Encyclopedia Titanica's contributors, and devotees who pray for him and spread word. Generations of the family preserved his letters and books; Joan Barry, William and Katherine's granddaughter, was one of those who shared family material online over many years. The family always knew the letters and books were there; in December 2026 they began photographing and transcribing them — his prize books, his Byron, and the letters on this page — with more correspondence still to be transcribed."}
+{yr:"1912–today",title:"The cause, and the archive",text:"An active cause for his canonization is promoted by Fr. Graham Smith and St Helen's parish, Ongar. Generations of the family preserved his letters and books; the family always knew they were there, and in December 2026 they began photographing and transcribing them — his prize books, his Byron, and his letters — with more correspondence still to be transcribed."}
 ];
 
 var OBJECTS=[
@@ -1086,7 +1431,7 @@ function renderArchive(){
   var era=null;
   shown.forEach(function(d){
     if(d.era!==era){era=d.era;arcList.appendChild(el('<h3 class="arc-era">'+esc(era)+'</h3>'))}
-    var item=el('<article class="arc-item'+(d.featured?' featured':'')+'">'
+    var item=el('<article class="arc-item'+(d.featured?' featured':'')+'" data-doc-id="'+d.id+'">'
       +'<button class="arc-head" aria-expanded="false">'
       +'<span class="arc-date">'+esc(d.date)+'</span>'
       +(d.featured?'<span class="arc-badge">Written aboard Titanic</span>':'')
@@ -1158,6 +1503,106 @@ function bindZoom(scope){
 
 document.getElementById("lbClose").addEventListener("click",function(){lb.close()});
 lb.addEventListener("click",function(e){if(e.target===lb)lb.close()});
+
+/* ---------- page views (hash routes; back button works, reload lands home) ---------- */
+(function(){
+  var TITLES={
+    home:"Father Thomas Byles — The Titanic Priest | A Family Archive of Letters & Documents",
+    story:"His story — Father Thomas Byles",
+    letters:"Letters — Father Thomas Byles",
+    archive:"Letters Archive · 59 documents — Father Thomas Byles",
+    objects:"Objects & photographs — Father Thomas Byles",
+    timeline:"Timeline — Father Thomas Byles",
+    family:"The family — Father Thomas Byles",
+    cause:"The cause for canonization — Father Thomas Byles",
+    about:"About this archive — Father Thomas Byles"
+  };
+  var NAV={home:null,story:"story",letters:"letters",archive:"archive",objects:"archive",
+           timeline:"archive",family:"family",cause:"cause",about:"about"};
+  var LEGACY={"early":"letters/early","aftermath":"family/aftermath",
+              "further-reading":"cause/further-reading","contact":"about/contact"};
+  var CHAPTER_TITLES=["A minister’s son, a Rossall schoolboy","Oxford, and the road to Rome",
+    "Priest at Ongar","The wedding decisions","Titanic","The aftermath","The cause today"];
+  var first=true;
+  function parse(){
+    var h=(window.location.hash||"").replace(/^#/,"");
+    if(LEGACY[h])h=LEGACY[h];
+    var parts=h.split("/").filter(Boolean);
+    return {page:parts[0]||"home",arg:parts[1]||null};
+  }
+  function openArchiveDoc(id){
+    var item=arcList.querySelector('[data-doc-id="'+id+'"]');
+    if(!item){
+      arcSearch.value="";arcFrom.value="";arcTo.value="";renderArchive();
+      item=arcList.querySelector('[data-doc-id="'+id+'"]');
+    }
+    if(!item)return false;
+    var detail=item.querySelector(".arc-detail");
+    if(detail.hidden)item.querySelector(".arc-head").click();
+    item.scrollIntoView({block:"start",behavior:"instant"});
+    return true;
+  }
+  function route(){
+    var r=parse(),page=r.page;
+    if(!TITLES[page]){page="home";r.arg=null}
+    Array.prototype.forEach.call(document.querySelectorAll(".page"),function(p){
+      p.hidden=p.getAttribute("data-page")!==page;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-nav]"),function(a){
+      if(a.getAttribute("data-nav")===NAV[page])a.setAttribute("aria-current","page");
+      else a.removeAttribute("aria-current");
+    });
+    document.title=TITLES[page];
+    var scrolled=false;
+    if(page==="story"){
+      var n=parseInt(r.arg,10);
+      if(!(n>=1&&n<=7))n=1;
+      Array.prototype.forEach.call(document.querySelectorAll(".chapter"),function(c){
+        c.hidden=c.getAttribute("data-chapter")!==String(n);
+      });
+      Array.prototype.forEach.call(document.querySelectorAll(".chapter-index a"),function(a,i){
+        if(i===n-1)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");
+      });
+      document.getElementById("chapterProgress").textContent=
+        "Chapter "+n+" of 7 — "+CHAPTER_TITLES[n-1];
+      document.getElementById("progressFill").style.width=(n/7*100)+"%";
+      document.title="Chapter "+n+": "+CHAPTER_TITLES[n-1]+" — Father Thomas Byles";
+    }
+    if(page==="letters"&&r.arg){
+      if(r.arg==="early"){
+        document.getElementById("early").scrollIntoView({block:"start",behavior:"instant"});scrolled=true;
+      }else{
+        for(var i=0;i<LETTERS.length;i++){
+          if(LETTERS[i].id===r.arg){
+            showLetter(i);
+            document.getElementById("letters").scrollIntoView({block:"start",behavior:"instant"});
+            scrolled=true;break;
+          }
+        }
+      }
+    }
+    if(page==="archive"&&r.arg)scrolled=openArchiveDoc(r.arg);
+    if(page==="family"&&r.arg==="aftermath"){
+      document.getElementById("aftermath").scrollIntoView({block:"start",behavior:"instant"});scrolled=true;
+    }
+    if(page==="cause"&&r.arg==="further-reading"){
+      document.getElementById("further-reading").scrollIntoView({block:"start",behavior:"instant"});scrolled=true;
+    }
+    if(page==="about"&&r.arg==="contact"){
+      document.getElementById("contact").scrollIntoView({block:"start",behavior:"instant"});scrolled=true;
+    }
+    if(!scrolled)window.scrollTo({top:0,left:0,behavior:"instant"});
+    if(!first){
+      var view=document.querySelector('.page[data-page="'+page+'"]');
+      var head=view?view.querySelector("h1"):null;
+      if(head&&!scrolled){head.setAttribute("tabindex","-1");head.focus({preventScroll:true})}
+    }
+    first=false;
+  }
+  window.addEventListener("hashchange",route);
+  route();
+})();
+
 </script>
 </body>
 </html>
