@@ -4,6 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<script>
+/* Reloading always lands at the top: don't restore the old scroll
+   position, and drop any #section anchor left in the URL by menu
+   navigation. First visits (including shared section links) and
+   in-page menu taps are untouched. */
+(function(){
+  try{ if("scrollRestoration" in history) history.scrollRestoration="manual"; }catch(e){}
+  var nav=null;
+  try{ nav=performance.getEntriesByType("navigation")[0]||null; }catch(e){}
+  var isReload=nav ? nav.type==="reload"
+                   : !!(performance.navigation&&performance.navigation.type===1);
+  if(!isReload) return;
+  if(window.location.hash){
+    try{ history.replaceState(null,"",window.location.pathname+window.location.search); }catch(e){}
+  }
+  function toTop(){ window.scrollTo(0,0); }
+  toTop();
+  document.addEventListener("DOMContentLoaded",function(){
+    toTop();
+    if(window.requestAnimationFrame) requestAnimationFrame(toTop);
+  });
+})();
+</script>
 <link rel="icon" href="data:,">
 <title>Father Thomas Byles — The Titanic Priest | A Family Archive of Letters &amp; Documents</title>
 <meta name="description" content="Father Thomas Roussel Davids Byles (1870–1912), Catholic priest who died on the Titanic — family archive of 59 transcribed letters, prize books &amp; documents.">
